@@ -1,0 +1,365 @@
+{
+  "lastUpdated": "2026-12-10",
+  "groups": [
+    {
+      "id": "us-federal",
+      "title": "US Federal",
+      "intro": "Challenge.gov closed on Mar 30, 2026 and agencies now post on their own sites. The GSA hub and each agency page are the sources of record. Status is what was visible on Dec 10, 2026.",
+      "calloutTitle": "Monitor these weekly",
+      "callout": "NIH challenges, the GSA hub, NASA's prizes page with CrowdPlat, and the AHRQ page carry nearly every open federal competition above. None has a feed, so the practical alert is a weekly page diff. Add the Federal Register search for 15 U.S.C. 3719 notices and the third-party feed (stale since Oct 27) as cross-checks. Dates on the GSA hub lag: it still lists DARPA Surgical, the DARPA D2 Sprint and the Army counter-drone event, whose entry windows have closed.",
+      "platforms": [
+        {
+          "name": "GSA challenges and prize competitions",
+          "url": "https://tts.gsa.gov/challenges",
+          "lists": "The federal 'select' list (13 entries) plus an 'other challenges' page, last updated Nov 12, 2026. usa.gov/challenges serves the same list",
+          "typicalPrize": "$72,000 to $15M",
+          "whoCanWin": "Set per challenge; most are U.S.-only to win",
+          "alerts": "No RSS or API; page diff only",
+          "status": "Live. Entry dates lag the agencies"
+        },
+        {
+          "name": "NIH challenges",
+          "url": "https://www.nih.gov/challenges",
+          "lists": "The biggest single list: more than a dozen open or upcoming, from NLM, NIDDK, NIA, NIMHD, ODSS and others",
+          "typicalPrize": "$25,000 awards up to $7.1M (QuSAFE)",
+          "whoCanWin": "Mostly U.S. citizens, permanent residents or U.S. entities",
+          "alerts": "No feed found. NIH's own Challenge Management Platform lists its challenges",
+          "status": "Live. A plain request returned 403; the page is readable in a browser"
+        },
+        {
+          "name": "NASA prizes, challenges and crowdsourcing",
+          "url": "https://www.nasa.gov/prizes-challenges-and-crowdsourcing/",
+          "lists": "Centers of Excellence prizes (Heliophysics, AMPERE, AVATAR, Lunar Grounding), many hosted on CrowdPlat",
+          "typicalPrize": "$20,000 to $1.5M",
+          "whoCanWin": "Varies: residence rule for CrowdPlat challenges, U.S. companies only for AMPERE, students only for several",
+          "alerts": "Sign-ups per challenge site (for example heliophysics-prize.org); no feed",
+          "status": "Live"
+        },
+        {
+          "name": "DARPA challenges",
+          "url": "https://www.darpa.mil/research/challenges",
+          "lists": "D2 Sprint, Surgical Competition, Triage (finished), Lift Challenge 2",
+          "typicalPrize": "$1M to $3.5M",
+          "whoCanWin": "Not verified per challenge",
+          "alerts": "Email list on the Lift Challenge page",
+          "status": "Live. Nothing open to new entrants: D2 qualification closed Dec 1, Surgical closed Nov 13. Lift Challenge 2 applications open early 2027 (notice DARPA-SN-27-16)"
+        },
+        {
+          "name": "Army xTech",
+          "url": "https://xtech.army.mil/competitions/",
+          "lists": "Prize competitions 'powered by xTech' with follow-on contract paths",
+          "typicalPrize": "$25,000 to $50,000 awards inside $1M pools",
+          "whoCanWin": "Varies; the counter-drone event allowed domestic and allied foreign firms",
+          "alerts": "None found",
+          "status": "Live, list loads by script. The one event found (G-TEAD SETAF-AF ACE 27-01) closed Nov 17"
+        },
+        {
+          "name": "DOE American-Made",
+          "url": "https://americanmadeprogram.org/compete/prizes-and-competitions",
+          "lists": "Energy prizes; HeroX mirrors them at herox.com/American-Made-Challenges",
+          "typicalPrize": "$2M to $70M",
+          "whoCanWin": "Mostly U.S.-based entities; PROSPECT is for U.S. universities",
+          "alerts": "Follow on HeroX; X account @AMCprizes",
+          "status": "Live, list loads by script. Nothing open in software or AI: Tribal Energy Phase 1 closed Dec 4 and PROSPECT Implementation Phase 1 closed Nov 25"
+        },
+        {
+          "name": "HHS: AHRQ, ACL and CDC",
+          "url": "https://www.ahrq.gov/si/sihealthcareimprovement.html",
+          "lists": "AHRQ super intelligence challenges; ACL Caregiver AI Prize ($2.5M, Phase 2 and 3 dates to come, acl.gov/caregiver-ai-competition)",
+          "typicalPrize": "$600,000 to $5.85M",
+          "whoCanWin": "U.S. citizens, permanent residents or U.S. entities (AHRQ)",
+          "alerts": "ACL 'Join List' email (CaregiverAI@acl.hhs.gov); AHRQ webinars",
+          "status": "Live. health.gov/grants/challenge-competitions is stale and still points to Challenge.gov"
+        },
+        {
+          "name": "DHS Science and Technology",
+          "url": "https://www.dhs.gov/science-and-technology/prize-competitions",
+          "lists": "One challenge: Ready, Set...ID the Biothreat ($999,990, AI biodetection)",
+          "typicalPrize": "Up to $450,000 grand prize",
+          "whoCanWin": "U.S. citizens, permanent residents or U.S. entities",
+          "alerts": "News releases",
+          "status": "Live. Stage 1 closed; eight finalists named Nov 17, so closed to new entrants"
+        },
+        {
+          "name": "NSF Grand Research Challenges",
+          "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+          "lists": "Quantum+X ($33M, launched Dec 8, 2026); a second $33M synthetic multicellularity challenge was announced Oct 8 per third-party notes",
+          "typicalPrize": "$50,000 Phase 1 awards",
+          "whoCanWin": "U.S.-based",
+          "alerts": "None found",
+          "status": "nsf.gov returned 403 to a plain request and one prizes URL returned 404; details were read through search results"
+        },
+        {
+          "name": "NIST PSCR open innovation",
+          "url": "https://www.nist.gov/ctl/pscr/open-innovation-prize-challenges",
+          "lists": "Public-safety communications prizes",
+          "typicalPrize": "Not stated",
+          "whoCanWin": "Not applicable",
+          "alerts": "None found",
+          "status": "Live, but 'Current and Upcoming' is empty and the latest listed challenge is from 2024"
+        },
+        {
+          "name": "Bureau of Reclamation",
+          "url": "https://www.usbr.gov/research/challenges/",
+          "lists": "Halt the Hitchhiker ($550,000 to Sep 30, 2027) and related prizes",
+          "typicalPrize": "Up to $550,000",
+          "whoCanWin": "Not verified",
+          "alerts": "None found",
+          "status": "Live. Third-party notes say later phases are for earlier winners; a new-entrant window was not confirmed"
+        },
+        {
+          "name": "AFWERX, SpaceWERX, NavalX",
+          "url": "https://afwerx.com/",
+          "lists": "Air Force, Space Force and Navy innovation arms; mostly SBIR and contract pitch events",
+          "typicalPrize": "Contracts rather than prizes",
+          "whoCanWin": "U.S. small businesses (typical)",
+          "alerts": "Not checked",
+          "status": "afwerx.com and spacewerx.us live; navalx.org did not respond. No open cash prize found"
+        },
+        {
+          "name": "EPA, USDA, NOAA, USGS, VA, DOT, Census, USAID",
+          "url": null,
+          "lists": "No consolidated prize page found",
+          "typicalPrize": "Not stated",
+          "whoCanWin": "Not applicable",
+          "alerts": "Watch item: Executive Order 14433 tells HHS and USDA to announce tick and mosquito prizes within 90 days, about Dec 28, 2026 (per third-party notes)",
+          "status": "EPA, VA and Census pages load with no prize list; NOAA, USDA, USGS, DOT and USAID returned 403 or 405"
+        },
+        {
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/",
+          "lists": "Notices citing 15 U.S.C. 3719 (the prize authority) sometimes announce challenges the hub never lists",
+          "typicalPrize": "Varies",
+          "whoCanWin": "Varies",
+          "alerts": "Public JSON API; needs a browser-like User-Agent. A 3719 search since Nov 1 returned a single unrelated notice, so it is noisy",
+          "status": "Live"
+        },
+        {
+          "name": "Grants.gov and SBIR.gov",
+          "url": "https://www.grants.gov/",
+          "lists": "Grants and small-business contracts, not prizes",
+          "typicalPrize": "Not applicable",
+          "whoCanWin": "Mostly U.S. organizations",
+          "alerts": "Alerts not tested",
+          "status": "Both live; use only to find non-prize funding"
+        },
+        {
+          "name": "federal-prize-feed (third-party mirror)",
+          "url": "https://github.com/munimtechnologies/federal-prize-feed",
+          "lists": "Open federal prizes as JSON, CSV, Atom and a deadline calendar, plus the Challenge.gov archive to 2021 (github.com/GSA/challenges-and-prizes)",
+          "typicalPrize": "Mirrors the sources above",
+          "whoCanWin": "Mirrors the sources above",
+          "alerts": "data/active.json, active.csv, feed.xml, deadlines.ics on raw.githubusercontent.com",
+          "status": "Live, but the data was built Oct 27, 2026 with no automatic refresh, so re-check generated_at before trusting it"
+        }
+      ]
+    },
+    {
+      "id": "third-party-hosts",
+      "title": "Third-Party Hosts",
+      "intro": "Agencies increasingly hand the sign-up, rules and leaderboard to an outside host. These are the ones carrying government prizes.",
+      "calloutTitle": null,
+      "callout": null,
+      "platforms": [
+        {
+          "name": "HeroX (government projects)",
+          "url": "https://www.herox.com/crowdsourcing-projects/government",
+          "lists": "NIH NIDDK Kidney AI, DOE American-Made and others",
+          "typicalPrize": "$50,000 to $70M",
+          "whoCanWin": "Often U.S.-only to win",
+          "alerts": "Email 'be the first to know' sign-up; no RSS found",
+          "status": "Live, list loads by script so a plain fetch shows nothing"
+        },
+        {
+          "name": "CrowdPlat",
+          "url": "https://work.crowdplat.com/challenge/nih-temporal-knowledge-graph-challenge",
+          "lists": "NASA Centers of Excellence challenges and NIH ODSS (the temporal knowledge graph challenge); shows registered-entrant counts",
+          "typicalPrize": "$20,000 to $1M",
+          "whoCanWin": "Residence rule on NASA challenges",
+          "alerts": "None found",
+          "status": "Live"
+        },
+        {
+          "name": "Freelancer: NASA Tournament Lab",
+          "url": "https://www.freelancer.com/nasa",
+          "lists": "NASA and NIH crowdsourced challenges",
+          "typicalPrize": "Varies",
+          "whoCanWin": "Varies",
+          "alerts": "None found",
+          "status": "Live; an open challenge was not confirmed"
+        },
+        {
+          "name": "Topcoder",
+          "url": "https://www.topcoder.com/challenges",
+          "lists": "NASA data science marathon matches",
+          "typicalPrize": "Varies",
+          "whoCanWin": "Varies",
+          "alerts": "None found",
+          "status": "Live, rendered by script; no open government challenge confirmed"
+        },
+        {
+          "name": "DrivenData",
+          "url": "https://www.drivendata.org/competitions/",
+          "lists": "Government work including the DOE GEMS geothermal prize ($300,000, completed Dec 2026)",
+          "typicalPrize": "$10,000 to $300,000",
+          "whoCanWin": "Open to the public",
+          "alerts": "Blog Atom feed only",
+          "status": "Live. The open competitions seen are not government-run"
+        },
+        {
+          "name": "Luminary Labs (NASA TechLeap platform)",
+          "url": "https://occ.nasatechleap.org/",
+          "lists": "NASA TechLeap Prize challenges",
+          "typicalPrize": "Up to $500,000 per winner over 3 phases",
+          "whoCanWin": "Individuals, teams and organizations",
+          "alerts": "None found",
+          "status": "Live. The Orbital Clarity Challenge registration closed Oct 28, so closed to new entrants"
+        },
+        {
+          "name": "NIH Challenge Management Platform",
+          "url": "https://repository.niddk.nih.gov/data-challenge",
+          "lists": "NLM SPARK and NIDDK challenges, plus guidance for participants",
+          "typicalPrize": "$250,000 SPARK tracks",
+          "whoCanWin": "U.S. rules for prizes",
+          "alerts": "None found",
+          "status": "Live"
+        }
+      ]
+    },
+    {
+      "id": "other-governments",
+      "title": "Other Governments and International Bodies",
+      "intro": "Outside the U.S., most government money goes out as grants or procurement rather than open cash prizes. Rows below say what was open on Dec 10, 2026.",
+      "calloutTitle": null,
+      "callout": null,
+      "platforms": [
+        {
+          "name": "Singapore: National Robotics Programme",
+          "url": "https://nrp.gov.sg/SGEAIchallenge/",
+          "lists": "Singapore Embodied AI Challenge for Manufacturing, open now (tracked above)",
+          "typicalPrize": "SGD 88,000",
+          "whoCanWin": "Teams anywhere per the FAQ; final rules pending",
+          "alerts": "Register-interest form on the site",
+          "status": "Live"
+        },
+        {
+          "name": "Singapore: AI Singapore prize challenges",
+          "url": "https://aisingapore.org/technology/prize-based-challenges/",
+          "lists": "Global prize challenges; the one listed as ongoing is the Safe and Secure LLMs challenge launched in 2024",
+          "typicalPrize": "Not stated",
+          "whoCanWin": "Global",
+          "alerts": "Mailing list sign-up on the site",
+          "status": "Live; nothing open now was confirmed"
+        },
+        {
+          "name": "Singapore: GovTech and IMDA",
+          "url": "https://www.tech.gov.sg/",
+          "lists": "Open innovation calls and problem statements, which are procurement-style rather than prizes",
+          "typicalPrize": "Not stated",
+          "whoCanWin": "Mostly Singapore-based firms",
+          "alerts": "None found",
+          "status": "tech.gov.sg and imda.gov.sg live; oip.gov.sg did not respond. A search summary says IMDA Open Innovation Call 28 closed in April 2026"
+        },
+        {
+          "name": "UK: Challenge Works (Nesta)",
+          "url": "https://challengeworks.org/",
+          "lists": "Longitude Prize on ALS (GBP 7.5M, AI drug targets) and the Manchester Prize (UK-led AI)",
+          "typicalPrize": "GBP 100,000 to GBP 1M per stage",
+          "whoCanWin": "ALS prize is international; Manchester Prize is UK-led",
+          "alerts": "Mailing list on the ALS site",
+          "status": "Live. ALS Stage 1 applications closed Dec 3, 2025; Manchester Round 2 finalists were chosen in Jan 2025. Nothing open to new entrants"
+        },
+        {
+          "name": "UK: Innovate UK funding service and UKRI",
+          "url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+          "lists": "Grant competitions with a searchable list; UKRI opportunities page lists council calls",
+          "typicalPrize": "Grants, not prizes",
+          "whoCanWin": "UK-registered organizations (the competitions checked)",
+          "alerts": "Keyword search; no feed tested",
+          "status": "UKRI page live; ARIA (aria.org.uk) live, funding rather than prizes"
+        },
+        {
+          "name": "EU: EIC Prizes and the Funding and Tenders portal",
+          "url": "https://eic.ec.europa.eu/eic-prizes_en",
+          "lists": "EIC prizes and Horizon Europe prize calls",
+          "typicalPrize": "EUR 50,000 to EUR 100,000 per project (Women Innovators)",
+          "whoCanWin": "Mostly EU and associated-country entities",
+          "alerts": "Portal sign-in alerts (not tested)",
+          "status": "Both live. The 2027 European Prize for Women Innovators closed Dec 1, 2026; no other open prize confirmed"
+        },
+        {
+          "name": "Canada: Impact Canada",
+          "url": "https://impact.canada.ca/",
+          "lists": "Federal challenge platform; Innovative Solutions Canada runs challenge-based funding",
+          "typicalPrize": "Varies",
+          "whoCanWin": "Canadian suppliers for ISC",
+          "alerts": "None found",
+          "status": "Live. /en/challenges redirected to a different page in the check, and the last challenge found (G7 GovAI Rapid Solution Labs) closed Dec 1, 2025"
+        },
+        {
+          "name": "India: MyGov Innovate",
+          "url": "https://innovateindia.mygov.in/",
+          "lists": "Ministry-sponsored challenges; open now are Agri Innovate (to Dec 15, 2026) and the India Water Pitch-Pilot-Scale Start-up Challenge (to Dec 15)",
+          "typicalPrize": "Not stated on the list page",
+          "whoCanWin": "Not verified; likely Indian citizens",
+          "alerts": "WordPress feed at /feed/ (did not load)",
+          "status": "Live. Both open items are sector-specific, not software or science. startupindia.gov.in also live"
+        },
+        {
+          "name": "UAE: Dubai Chamber of Digital Economy",
+          "url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+          "lists": "Create AI Agents Championship (tracked above)",
+          "typicalPrize": "USD 150,000 per category",
+          "whoCanWin": "Open worldwide; winners must set up or hold a Dubai company (per a news summary)",
+          "alerts": "Registration page only",
+          "status": "Live. dubaifuture.ae also live with no prize found"
+        },
+        {
+          "name": "ITU AI for Good",
+          "url": "https://aiforgood.itu.int/",
+          "lists": "Innovation Factory pitch competition and the ITU challenges run on Zindi (tracked above)",
+          "typicalPrize": "$20,000 finale; EUR 20,000 on each Zindi challenge",
+          "whoCanWin": "Open to all",
+          "alerts": "Zindi and AI for Good event pages; no feed",
+          "status": "Live"
+        },
+        {
+          "name": "ESA and EU Space (CASSINI)",
+          "url": "https://business.esa.int/",
+          "lists": "Hackathons: ESA Datalabs Euclid (Nov 23-26), EarthCODE (registration closed Oct 30), CASSINI 12th",
+          "typicalPrize": "No cash prize confirmed",
+          "whoCanWin": "Mostly Europe",
+          "alerts": "None found",
+          "status": "esa.int and business.esa.int live"
+        },
+        {
+          "name": "NATO DIANA",
+          "url": "https://www.diana.nato.int/en",
+          "lists": "Defence innovation accelerator and challenge programme",
+          "typicalPrize": "Not verified",
+          "whoCanWin": "Allied-country startups",
+          "alerts": "None found",
+          "status": "Live; prizes were not verified"
+        },
+        {
+          "name": "Australia: industry.gov.au, CSIRO",
+          "url": null,
+          "lists": "Industry and science agency challenges",
+          "typicalPrize": "Not stated",
+          "whoCanWin": "Not applicable",
+          "alerts": "None found",
+          "status": "Both returned 403. A search found no open cash prize"
+        },
+        {
+          "name": "UN, UNICEF and WIPO",
+          "url": "https://www.un.org/digital-emerging-technologies/",
+          "lists": "Digital and innovation offices",
+          "typicalPrize": "Not stated",
+          "whoCanWin": "Not applicable",
+          "alerts": "None found",
+          "status": "Pages live; UN Global Pulse returned 403. No open cash challenge found"
+        }
+      ]
+    }
+  ]
+}

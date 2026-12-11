@@ -1,0 +1,61 @@
+{
+  "lastUpdated": "2026-12-10",
+  "topPicksIntro": "Five open competitions worth reading first for prize size, who can enter, and how soon they close.",
+  "topPicksNote": "Eligibility depends on where entrants live and work. NSF, NIH and several federal prizes pay only U.S. entities or citizens, and some Devpost events exclude Quebec, Brazil and other regions. Rows marked Restricted or Confirm need a rules read first.",
+  "topPicks": [
+    {
+      "name": "Codegeist 2026",
+      "url": "https://codegeist2026.devpost.com/",
+      "summary": "$120,000 cash, closes Dec 22, 2026 (PT). The largest pool open to companies. A Forge app can be listed on the Atlassian Marketplace."
+    },
+    {
+      "name": "Physical Engineering's Last Exam",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "summary": "$400,000 from Google, closes Jan 5, 2027 (UTC). Judged on a write-up of an open-source agent harness. About 220 teams had registered when checked, so the pool per team is unusually high."
+    },
+    {
+      "name": "NSF Quantum+X, Phase 1",
+      "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x",
+      "summary": "Up to 40 awards of $50,000 for a quantum-algorithm concept with benchmarks, no hardware run. Applications close Apr 9, 2027 (ET). Staged prizes with finance, biotech and energy partners. U.S.-based entrants only."
+    },
+    {
+      "name": "Create AI Agents Championship",
+      "url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+      "summary": "A $150,000 grant to each of four category winners, pitching to investors and government leaders, aimed at prototype-stage agents. Registration closes in January 2027; confirm the exact day on the page."
+    },
+    {
+      "name": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "summary": "$30,000 cash, closes Jan 25, 2027 (PT). Open to companies, and judged by Twilio developer-relations and product staff."
+    }
+  ],
+  "governmentPicksIntro": "Five of the 20 government competitions to read first, chosen for a small software team and for how soon they close. Dates use the organizer's own time zone.",
+  "governmentPicksNote": "Most federal prizes pay only U.S. citizens, permanent residents or U.S.-incorporated entities. NIH rules for SPARK and Kidney AI let non-U.S. teammates join a team without receiving prize money. Residence-based NASA rules (FAR 25.003 countries) and the open competitions from Singapore, Dubai and ITU do not depend on U.S. citizenship. Use the geography filter in the tracker.",
+  "governmentPicks": [
+    {
+      "name": "Singapore Embodied AI Challenge for Manufacturing",
+      "url": "https://nrp.gov.sg/SGEAIchallenge/",
+      "summary": "SGD 88,000 pool (champion SGD 50,000). Open to teams anywhere per the FAQ; the online simulation phase closes Dec 31, 2026 and the finals are in Singapore on Mar 20, 2027. Robotics and sim-to-real work."
+    },
+    {
+      "name": "NIH It's About Time (temporal reasoning in knowledge graphs)",
+      "url": "https://work.crowdplat.com/challenge/nih-temporal-knowledge-graph-challenge",
+      "summary": "$1M total, with up to 10 Phase 1 awards of $25,000 for a concept write-up due Jan 15, 2027. U.S.-only to win per a summary of the rules, so a U.S. entity would need to lead."
+    },
+    {
+      "name": "NASA Lunar Grounding Challenge",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/lunar-grounding-challenge/",
+      "summary": "Up to $150,000, closes Jan 15, 2027, free to enter. Eligibility is by residence (U.S. or a FAR 25.003 designated country), not citizenship. India and China are excluded."
+    },
+    {
+      "name": "AHRQ Clinical Evidence Synthesis Transformation Challenge",
+      "url": "https://www.ahrq.gov/si/sihealthcareimprovement.html",
+      "summary": "$5.85M total, Phase 1 up to 5 x $100,000, open Jan 11 to Mar 12, 2027 (5:00 PM ET). Build an AI system that automates systematic reviews. U.S. citizens, permanent residents or U.S.-incorporated companies only."
+    },
+    {
+      "name": "Marine Corps Wargaming Prize Challenge",
+      "url": "https://centralfloridatechgrove.org/marine-corps-wargaming-prize-challenge/",
+      "summary": "$1,999,999 total, due Mar 1, 2027 (11:59 PM ET). Wargaming software and AI specialty prizes. Every individual must be a U.S. citizen."
+    }
+  ]
+}

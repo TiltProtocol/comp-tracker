@@ -1,0 +1,169 @@
+{
+  "lastUpdated": "2026-12-10",
+  "intro": "Ranked for cash plus industry exposure. Rank 1 and 2 hold most of the large pools that accept companies.",
+  "directories": [
+    {
+      "rank": 1,
+      "name": "Devpost",
+      "url": "https://devpost.com/hackathons",
+      "covers": "Sponsor-run software and AI hackathons (Atlassian, Twilio, AWS, JetBrains)",
+      "typicalPrize": "$10k-$120k at the top; a long tail under $5k",
+      "teamFit": "Most sponsor events accept companies; filter out student-only ones",
+      "alerts": "RSS is retired (HTTP 410). The site's own JSON list works: devpost.com/api/hackathons?status[]=open&status[]=upcoming&order_by=prize-amount (unofficial, can change). Headline prize can include non-cash, so check the rules."
+    },
+    {
+      "rank": 2,
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/competitions",
+      "covers": "ML, data, math, quantum and engineering competitions, many from Google and industry",
+      "typicalPrize": "$40k-$400k",
+      "teamFit": "Open to individuals and teams worldwide, 18+",
+      "alerts": "Kaggle API and CLI need an API token (the list endpoint returned 401 without one). Email notifications are set in the account."
+    },
+    {
+      "rank": 3,
+      "name": "GSA challenges hub (replaced Challenge.gov; USA.gov mirrors it)",
+      "url": "https://tts.gsa.gov/challenges",
+      "covers": "Federal prizes from NASA, NIH, DARPA and others; Challenge.gov closed Mar 30, 2026. See the government platform tables for every source checked",
+      "typicalPrize": "$50k to $7M+",
+      "teamFit": "Strong industry and agency exposure, but many require U.S. entities or citizens to win",
+      "alerts": "No feed. A third-party GitHub project, munimtechnologies/federal-prize-feed (moved from munimv2), exports JSON, CSV, Atom and a calendar, but its data was last built Oct 27, 2026 and it has no automatic refresh."
+    },
+    {
+      "rank": 4,
+      "name": "HeroX",
+      "url": "https://www.herox.com/crowdsourcing-projects/enter",
+      "covers": "Hosts NIH, NASA Tournament Lab, DOE American-Made and corporate challenges",
+      "typicalPrize": "$50k-$10M",
+      "teamFit": "Team and startup friendly; many are U.S.-only to win",
+      "alerts": "Email subscribe form for new challenges; no feed found."
+    },
+    {
+      "rank": 5,
+      "name": "Zindi",
+      "url": "https://zindi.world/competitions",
+      "covers": "Data science challenges from ITU, AMD and companies, Africa-rooted but global",
+      "typicalPrize": "$1k-$25k",
+      "teamFit": "Open to all, individuals and small teams",
+      "alerts": "Site is rendered in the browser; no RSS found. Track it through the aggregators below."
+    },
+    {
+      "rank": 6,
+      "name": "DrivenData",
+      "url": "https://www.drivendata.org/competitions/",
+      "covers": "Social-impact ML with NASA, NIH, MIT and Mozilla",
+      "typicalPrize": "$10k-$650k",
+      "teamFit": "Open to the public; winners license solutions as open source",
+      "alerts": "Footer RSS (drivendata.co/feeds/all.atom.xml) is the blog and news feed, not a competition list."
+    },
+    {
+      "rank": 7,
+      "name": "Starfield Labs (lablab.ai)",
+      "url": "https://starfieldlabs.ai/ai-hackathons",
+      "covers": "Short online AI hackathons; lablab.ai now redirects here",
+      "typicalPrize": "$3k-$10k",
+      "teamFit": "Solo or team; good for quick builds",
+      "alerts": "Email signup for the next hackathon."
+    },
+    {
+      "rank": 8,
+      "name": "DoraHacks",
+      "url": "https://dorahacks.io/hackathon",
+      "covers": "Web3, AI and frontier-tech hackathons",
+      "typicalPrize": "$1k-$40k, often paid in tokens",
+      "teamFit": "Teams welcome; verify each prize is cash",
+      "alerts": "Newsletter at dorahacks.io/blog/news/dora-hackathons."
+    },
+    {
+      "rank": 9,
+      "name": "Superteam Earn",
+      "url": "https://earn.superteam.fun",
+      "covers": "Solana-ecosystem bounties and hackathons",
+      "typicalPrize": "$250-$13k, paid in USDC",
+      "teamFit": "Individuals and teams; web3 only",
+      "alerts": "Public JSON: earn.superteam.fun/api/listings?type=bounty&take=40."
+    },
+    {
+      "rank": 10,
+      "name": "ETHGlobal",
+      "url": "https://ethglobal.com/events",
+      "covers": "Ethereum hackathons: Cannes Apr 14-16, New York Jun 2027, Tokyo Aug 2027, Lisbon Oct 2027",
+      "typicalPrize": "Pools in the six figures (ETHGlobal Mumbai 2026 listed $175,000)",
+      "teamFit": "Teams of 1-5, in person; crypto only",
+      "alerts": "No feed found; the events page lists upcoming dates."
+    }
+  ],
+  "alsoChecked": [
+    {
+      "name": "MLH",
+      "url": "https://www.mlh.com/seasons/2027/events",
+      "verdict": "Student hackathon league. Skip unless a student on the team can enter; most events have little or no cash."
+    },
+    {
+      "name": "Devfolio",
+      "url": "https://devfolio.co/hackathons",
+      "verdict": "Mostly Indian college and web3 events with no prize shown on the list."
+    },
+    {
+      "name": "Unstop",
+      "url": "https://unstop.com/hackathons",
+      "verdict": "India-centric; the aggregator shows most open events as students-only or in-person in India."
+    },
+    {
+      "name": "HackerEarth",
+      "url": "https://www.hackerearth.com/challenges/hackathon/",
+      "verdict": "Company hiring and enterprise hackathons; listing is rendered in the browser and prizes could not be read."
+    },
+    {
+      "name": "Taikai",
+      "url": "https://taikai.network/hackathons",
+      "verdict": "EU-centric (EUR 1k-20k); everything on the list was finished when checked."
+    },
+    {
+      "name": "Hackster.io contests",
+      "url": "https://www.hackster.io/contests",
+      "verdict": "Hardware and embedded contests with small cash pools; Infineon, Nordic, Arduino sponsors."
+    },
+    {
+      "name": "XPRIZE",
+      "url": "https://www.xprize.org/prizes",
+      "verdict": "Multi-year prizes ($5M Quantum Applications, $119M Water Scarcity). Quantum Applications is already in finals, so it is not open to new teams."
+    },
+    {
+      "name": "AIcrowd",
+      "url": "https://www.aicrowd.com/challenges",
+      "verdict": "The listing page carried spam tags and looked unmaintained; low trust."
+    },
+    {
+      "name": "Topcoder",
+      "url": "https://www.topcoder.com/challenges",
+      "verdict": "Listings are rendered in the browser; a NASA crater-detection challenge with $55,000 showed as finished."
+    },
+    {
+      "name": "Wazoku / InnoCentive",
+      "url": "https://www.wazoku.com/",
+      "verdict": "Site is live but open challenges could not be read; check manually."
+    }
+  ],
+  "aggregators": [
+    {
+      "name": "AI Contest",
+      "url": "https://aicontest.info/",
+      "covers": "Kaggle, Devpost, DrivenData, Zindi and Unstop in one place, with students-only flags",
+      "subscribe": "RSS: aicontest.info/feed.xml. Calendar: aicontest.info/calendar.ics (98 deadlines when checked). An MCP link is on the site."
+    },
+    {
+      "name": "DevGrants Daily",
+      "url": "https://devgrantsdaily.com/hackathons/ai/",
+      "covers": "AI, web3 and hardware hackathons, each checked against the organizer page",
+      "subscribe": "RSS: devgrantsdaily.com/feed.xml. Telegram: @devgrants_daily."
+    },
+    {
+      "name": "AI Bounty Radar",
+      "url": "https://aibountyradar.com/",
+      "covers": "Verified pure-cash contests of $500+, ranked by pool per entrant",
+      "subscribe": "RSS: aibountyradar.com/rss.xml (42 items when checked)."
+    }
+  ],
+  "alertsIntro": "No single directory covers everything and Devpost has shut its RSS, so the practical setup is one of these aggregators for new entries plus the Devpost JSON for the biggest sponsor events."
+}

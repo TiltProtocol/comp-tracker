@@ -10,6 +10,8 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  # Creating the Pages site needs Administration, which pages: write does not include.
+  administration: write
 
 concurrency:
   group: pages

@@ -1,0 +1,146 @@
+{
+  "lastUpdated": "2026-12-12",
+  "intro": "Accounts and searches for the weekly sweep of X. Add a handle only after checking its follower count and bio against the organizer's site; many look-alike accounts exist.",
+  "accounts": [
+    {
+      "handle": "@devpost",
+      "followers": 22329,
+      "why": "Announces sponsor hackathons the day they open (Twilio Voice AI)"
+    },
+    {
+      "handle": "@DoraHacks",
+      "followers": 38562,
+      "why": "Web3 and AI hackathons and bounties; the platform list could not be fetched"
+    },
+    {
+      "handle": "@SuperteamEarn",
+      "followers": 39141,
+      "why": "Solana bounties and hackathons in USDC"
+    },
+    {
+      "handle": "@ETHGlobal",
+      "followers": 108201,
+      "why": "Hackathon dates (next in-person ones in 2027)"
+    },
+    {
+      "handle": "@kaggle",
+      "followers": 325461,
+      "why": "New competitions"
+    },
+    {
+      "handle": "@drivendataorg",
+      "followers": 5282,
+      "why": "NASA, DOE and NIH prize competitions (Data to Discovery, GEMS, SPARK)"
+    },
+    {
+      "handle": "@xprize",
+      "followers": 98415,
+      "why": "Multi-year grand prizes"
+    },
+    {
+      "handle": "@DARPA",
+      "followers": 284855,
+      "why": "Challenges"
+    },
+    {
+      "handle": "@AFWERX",
+      "followers": 11727,
+      "why": "Air Force open topics and prize calls"
+    },
+    {
+      "handle": "@DIU_x",
+      "followers": 40779,
+      "why": "DIU solicitations"
+    },
+    {
+      "handle": "@lablabai",
+      "followers": 25599,
+      "why": "AI hackathons (now Starfield Labs)"
+    },
+    {
+      "handle": "@Topcoder",
+      "followers": 45580,
+      "why": "Paid challenges, including AI and data"
+    },
+    {
+      "handle": "@scrollprize",
+      "followers": 5388,
+      "why": "Vesuvius Challenge progress prizes"
+    },
+    {
+      "handle": "@HackListHQ",
+      "followers": 2079,
+      "why": "Daily lists of hackathons closing this week, with prize pools"
+    },
+    {
+      "handle": "@AUTOWAR25",
+      "followers": 1907,
+      "why": "Daily defense-autonomy alerts that include Army xTech openings"
+    },
+    {
+      "handle": "@MLHacks",
+      "followers": 67796,
+      "why": "Student league; low cash, skip unless a student is on the team"
+    },
+    {
+      "handle": "@huggingface",
+      "followers": 871397,
+      "why": "Hub hackathons and partner competitions"
+    },
+    {
+      "handle": "@nesta_uk",
+      "followers": 101025,
+      "why": "Parent of Challenge Works (the Challenge Works account itself has about 15 followers)"
+    }
+  ],
+  "queries": [
+    "(\"hackathon\" (\"prize pool\" OR \"in prizes\" OR \"cash prizes\" OR USDC)) -is:retweet lang:en",
+    "(\"$100,000\" OR \"$50,000\" OR \"$250,000\" OR \"$1M\" OR \"$500,000\") (hackathon OR challenge OR competition) (apply OR submissions OR register) -is:retweet lang:en",
+    "(AI challenge OR \"AI hackathon\") (prize OR prizes) (deadline OR \"submissions open\" OR \"now open\") -is:retweet lang:en",
+    "(bounty OR bounties) (AI OR agent OR \"open source\") (USDC OR \"$\") (submit OR deadline) -is:retweet lang:en",
+    "(\"prize competition\" OR \"prize challenge\" OR \"grand challenge\") (NASA OR DARPA OR NIH OR DOE OR \"Department of\" OR Army OR \"Air Force\") -is:retweet lang:en",
+    "(\"non-dilutive\" OR \"startup competition\" OR \"pitch competition\" OR \"startup challenge\") (prize OR \"$\") (apply OR deadline) -is:retweet lang:en",
+    "(Kaggle OR Zindi OR DrivenData OR Topcoder OR HeroX OR XPRIZE) (prize OR \"$\") (launch OR \"now live\" OR \"new competition\") -is:retweet lang:en",
+    "(buildathon OR hackathon) (Solana OR Base OR Sui OR Arbitrum OR Monad OR Avalanche) (\"prize pool\" OR \"$\") (deadline OR submissions OR open) -is:retweet lang:en"
+  ],
+  "queryNotes": "Use searchPostsAll with max_results 25, sort_order relevancy, start_time 7-14 days back, expansions author_id. Eight calls used 8 of 30 per-minute reads. Each run: collect URLs from entities.urls, dedupe against competitions.json, then verify on the organizer page. Add a run of getUsersPosts on the accounts above for gaps.",
+  "ignore": [
+    {
+      "handle": "@nasaprize",
+      "reason": "Not the official NASA account (unrelated bio)"
+    },
+    {
+      "handle": "@MITSolve",
+      "reason": "9 followers; not MIT Solve's official account"
+    },
+    {
+      "handle": "@drivendata",
+      "reason": "3 followers; the real account is @drivendataorg"
+    },
+    {
+      "handle": "@HeroX",
+      "reason": "46 followers; not the platform's main account"
+    },
+    {
+      "handle": "@wazoku",
+      "reason": "3 followers; unofficial"
+    },
+    {
+      "handle": "@ChallengeWorks",
+      "reason": "15 followers; use @nesta_uk"
+    },
+    {
+      "handle": "@AiContestInfo",
+      "reason": "0 followers; use the aicontest.info site and feed instead"
+    },
+    {
+      "handle": "make.fun referral posts",
+      "reason": "Referral spam about small USDC AI bounties; ignore"
+    },
+    {
+      "handle": "Creator-contest and token-reward threads",
+      "reason": "Social-post and meme contests paid in project tokens; not cash prizes for building"
+    }
+  ],
+  "howToGrow": "Each run: run the queries (25 results each, relevance order, last 7 to 14 days), list the organizer links in each post, drop any already in data/competitions.json, then verify the organizer page for prize, deadline and eligibility. Add accounts that surface two or more verified competitions in a run; move accounts that post only referral or token-reward content to the ignore list."
+}

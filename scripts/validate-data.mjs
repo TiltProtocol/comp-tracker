@@ -36,6 +36,7 @@ const competitions = read("competitions.json");
 const directories = read("directories.json");
 const platforms = read("government-platforms.json");
 const highlights = read("highlights.json");
+const xmon = read("x-monitoring.json");
 
 for (const [name, file] of [
   ["meta.json", meta],
@@ -43,6 +44,7 @@ for (const [name, file] of [
   ["directories.json", directories],
   ["government-platforms.json", platforms],
   ["highlights.json", highlights],
+  ["x-monitoring.json", xmon],
 ]) {
   if (!file) continue;
   req(name, file, "lastUpdated", "string");
@@ -144,6 +146,29 @@ if (highlights) {
   }
 }
 
+if (xmon) {
+  for (const key of ["intro", "queryNotes", "howToGrow"]) req("x-monitoring.json", xmon, key, "string");
+  for (const key of ["accounts", "queries", "ignore"]) req("x-monitoring.json", xmon, key, "array");
+  const handles = new Set();
+  (xmon.accounts || []).forEach((item, index) => {
+    const where = `accounts[${index}]`;
+    req(where, item, "handle", "string");
+    req(where, item, "followers", "number");
+    req(where, item, "why", "string");
+    if (item?.handle && !/^@[A-Za-z0-9_]{1,15}$/.test(item.handle)) errors.push(`${where}: bad handle ${item.handle}`);
+    if (item?.handle) {
+      if (handles.has(item.handle.toLowerCase())) errors.push(`${where}: duplicate handle`);
+      handles.add(item.handle.toLowerCase());
+    }
+  });
+  (xmon.queries || []).forEach((item, index) => {
+    if (typeof item !== "string" || item.length < 10) errors.push(`queries[${index}] must be a search string`);
+  });
+  (xmon.ignore || []).forEach((item, index) => {
+    for (const field of ["handle", "reason"]) req(`ignore[${index}]`, item, field, "string");
+  });
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
@@ -151,5 +176,5 @@ if (errors.length) {
 
 const platformCount = (platforms?.groups || []).reduce((sum, group) => sum + group.platforms.length, 0);
 console.log(
-  `ok: ${competitions.competitions.length} competitions, ${directories.directories.length} directories, ${platformCount} government platforms`
+  `ok: ${competitions.competitions.length} competitions, ${directories.directories.length} directories, ${platformCount} government platforms, ${xmon.accounts.length} monitored X accounts, ${xmon.queries.length} X queries`
 );

@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-10",
-  "topPicksIntro": "Five open competitions worth reading first for prize size, who can enter, and how soon they close.",
+  "lastUpdated": "2026-12-12",
+  "topPicksIntro": "Seven open competitions worth reading first for prize size, who can enter, and how soon they close.",
   "topPicksNote": "Eligibility depends on where entrants live and work. NSF, NIH and several federal prizes pay only U.S. entities or citizens, and some Devpost events exclude Quebec, Brazil and other regions. Rows marked Restricted or Confirm need a rules read first.",
   "topPicks": [
     {
@@ -27,9 +27,19 @@
       "name": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
       "summary": "$30,000 cash, closes Jan 25, 2027 (PT). Open to companies, and judged by Twilio developer-relations and product staff."
+    },
+    {
+      "name": "NASA Data to Discovery",
+      "url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "summary": "$380,000 total; Phase 1 research proposals pay at least $15,000 each and are due Feb 23, 2027 (UTC). Cash goes to U.S. citizens and permanent residents or teams they lead."
+    },
+    {
+      "name": "Imagine Cup 2027",
+      "url": "https://imaginecup.microsoft.com/en-us",
+      "summary": "$250,000 for the champion, applications close Feb 28, 2027 (CST). Open to registered startups founded on or after Nov 2, 2024; it is no longer student-only."
     }
   ],
-  "governmentPicksIntro": "Five of the 20 government competitions to read first, chosen for a small software team and for how soon they close. Dates use the organizer's own time zone.",
+  "governmentPicksIntro": "Five of the 23 government competitions to read first, chosen for a small software team and for how soon they close. Dates use the organizer's own time zone.",
   "governmentPicksNote": "Most federal prizes pay only U.S. citizens, permanent residents or U.S.-incorporated entities. NIH rules for SPARK and Kidney AI let non-U.S. teammates join a team without receiving prize money. Residence-based NASA rules (FAR 25.003 countries) and the open competitions from Singapore, Dubai and ITU do not depend on U.S. citizenship. Use the geography filter in the tracker.",
   "governmentPicks": [
     {

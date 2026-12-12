@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-12",
   "intro": "Ranked for cash plus industry exposure. Rank 1 and 2 hold most of the large pools that accept companies.",
   "directories": [
     {
@@ -63,7 +63,7 @@
       "covers": "Short online AI hackathons; lablab.ai now redirects here",
       "typicalPrize": "$3k-$10k",
       "teamFit": "Solo or team; good for quick builds",
-      "alerts": "Email signup for the next hackathon."
+      "alerts": "Email signup for the next hackathon. Checked Dec 12, 2026: two live events, Dark Factory (tracked) and Ultimate AI Game Hackathon (prize is a PS5 Pro and GTA VI, not cash)."
     },
     {
       "rank": 8,
@@ -72,7 +72,7 @@
       "covers": "Web3, AI and frontier-tech hackathons",
       "typicalPrize": "$1k-$40k, often paid in tokens",
       "teamFit": "Teams welcome; verify each prize is cash",
-      "alerts": "Newsletter at dorahacks.io/blog/news/dora-hackathons."
+      "alerts": "Newsletter at dorahacks.io/blog/news/dora-hackathons. Checked Dec 12, 2026: the list page returned HTTP 405 to the fetch tool; follow @DoraHacks on X and the AI Contest mirror instead."
     },
     {
       "rank": 9,
@@ -90,7 +90,70 @@
       "covers": "Ethereum hackathons: Cannes Apr 14-16, New York Jun 2027, Tokyo Aug 2027, Lisbon Oct 2027",
       "typicalPrize": "Pools in the six figures (ETHGlobal Mumbai 2026 listed $175,000)",
       "teamFit": "Teams of 1-5, in person; crypto only",
-      "alerts": "No feed found; the events page lists upcoming dates."
+      "alerts": "No feed found; the events page lists upcoming dates. Checked Dec 12, 2026: no open hackathon; next in-person events are Cannes (Apr 2027) and New York (Jun 2027)."
+    },
+    {
+      "rank": 11,
+      "name": "Luma (luma.com) hackathon events",
+      "url": "https://luma.com/",
+      "covers": "Sponsor and community hackathons, including AI-lab and dev-tool events (Postman x Anthropic, Aurora, OSS4AI)",
+      "typicalPrize": "$5k-$30k cash on the ones with money; many are in person or already past",
+      "teamFit": "Mixed; many need host approval and many pages show 'Past Event' and cannot be entered",
+      "alerts": "No feed seen. Search 'hackathon cash prize' and filter by upcoming; pages mark past events."
+    },
+    {
+      "rank": 12,
+      "name": "Superpower Daily events",
+      "url": "https://superpowerdaily.com/",
+      "covers": "Mirror of Luma events with dates and prize text (found the Agents & APIs hackathon)",
+      "typicalPrize": "$5k-$20k",
+      "teamFit": "Use only to discover; register on the Luma original",
+      "alerts": "Not checked for a feed"
+    },
+    {
+      "rank": 13,
+      "name": "Apart Research sprints",
+      "url": "https://apartresearch.com/sprints",
+      "covers": "Monthly online AI-safety research hackathons (Rogue AI sprint paid $10,000)",
+      "typicalPrize": "$2k-$10k plus credits",
+      "teamFit": "Open worldwide, weekend format, solo or team",
+      "alerts": "Page lists live and upcoming sprints; page diff"
+    },
+    {
+      "rank": 14,
+      "name": "Vesuvius Challenge (Scroll Prize)",
+      "url": "https://scrollprize.org/prizes",
+      "covers": "Standing ML and computer-vision prizes with progress prizes through the year",
+      "typicalPrize": "$2.29M open pool; Grand Prize $800k",
+      "teamFit": "Individuals and teams",
+      "alerts": "@scrollprize on X; page diff"
+    },
+    {
+      "rank": 15,
+      "name": "Army PIT / FUZE opportunities",
+      "url": "https://pit.army.mil/opportunities/",
+      "covers": "Army xTech competitions plus SBIR, TMI and other FUZE calls; each xTech call posts here and on xtech.army.mil",
+      "typicalPrize": "$500k-$600k pools per competition, $10k-$150k per winner",
+      "teamFit": "Companies with a field-ready product; many calls only run 2-3 weeks",
+      "alerts": "No feed; weekly page diff of xtech.army.mil/competitions"
+    },
+    {
+      "rank": 16,
+      "name": "Imagine Cup (Microsoft)",
+      "url": "https://imaginecup.microsoft.com/en-us",
+      "covers": "Annual startup competition; the 2027 edition is open to registered startups, not only students",
+      "typicalPrize": "$250k champion; $50k and $25k next",
+      "teamFit": "Needs a startup founded on or after Nov 2, 2024 and Azure usage",
+      "alerts": "Annual; check each October"
+    },
+    {
+      "rank": 17,
+      "name": "Hackathon Radar",
+      "url": "https://www.hackathonradar.com/",
+      "covers": "Claims 974 open hackathons from 50+ platforms with quality scores and a prize filter",
+      "typicalPrize": "Mixed; $8.4M listed in total",
+      "teamFit": "Discovery only; confirm on the organizer page",
+      "alerts": "Not checked for a feed"
     }
   ],
   "alsoChecked": [
@@ -102,7 +165,7 @@
     {
       "name": "Devfolio",
       "url": "https://devfolio.co/hackathons",
-      "verdict": "Mostly Indian college and web3 events with no prize shown on the list."
+      "verdict": "Checked Dec 12, 2026 through its public JSON (api.devfolio.co/api/hackathons?filter=application_open): all 20 open events were Indian college or in-person events with no prize shown. Keep skipping."
     },
     {
       "name": "Unstop",
@@ -117,7 +180,7 @@
     {
       "name": "Taikai",
       "url": "https://taikai.network/hackathons",
-      "verdict": "EU-centric (EUR 1k-20k); everything on the list was finished when checked."
+      "verdict": "EU-centric. Dec 12 list shows Build for the Future Hackathon 2026 (EUR 17,500) and a SpaceXAI lab for Portuguese SMEs ($3,500); dates and eligibility could not be read, so neither was added."
     },
     {
       "name": "Hackster.io contests",
@@ -137,12 +200,37 @@
     {
       "name": "Topcoder",
       "url": "https://www.topcoder.com/challenges",
-      "verdict": "Listings are rendered in the browser; a NASA crater-detection challenge with $55,000 showed as finished."
+      "verdict": "Listings are rendered in the browser and the fetch tool got a 404 on Dec 12. Topcoder announces new paid challenges on X (@Topcoder); use that."
     },
     {
       "name": "Wazoku / InnoCentive",
       "url": "https://www.wazoku.com/",
-      "verdict": "Site is live but open challenges could not be read; check manually."
+      "verdict": "Challenges list at wazokucrowd.com/challenges loads. The Global Prize for Innovation in Water ($800,000) is closed. Re-read the list weekly."
+    },
+    {
+      "name": "MIT Solve Global Challenges",
+      "url": "https://solve.mit.edu/challenges",
+      "verdict": "2027 cycle closed Nov 2, 2026 ($10,000 grant per Solver, over $1M total). Reopens in the fall of 2027."
+    },
+    {
+      "name": "Startup World Cup",
+      "url": "https://www.startupworldcup.io/",
+      "verdict": "Regionals (USA Regional in Las Vegas on Jan 7, 2027) lead to a $1M investment prize, which is equity, not a cash prize. Not added."
+    },
+    {
+      "name": "Hugging Face hackathons and forum challenges",
+      "url": "https://discuss.huggingface.co/",
+      "verdict": "Fastest Brain Challenge has no cash prize. White Circle post-training competition ($400k) closed applications Nov 30."
+    },
+    {
+      "name": "Gemini XPRIZE ($2M)",
+      "url": "https://xprize.devpost.com/",
+      "verdict": "Ended Aug 17, 2026. Not added."
+    },
+    {
+      "name": "The Grok Hack",
+      "url": "https://grokhack.com/",
+      "verdict": "Prize listed as TBA and the window was November. Not added."
     }
   ],
   "aggregators": [
@@ -163,6 +251,18 @@
       "url": "https://aibountyradar.com/",
       "covers": "Verified pure-cash contests of $500+, ranked by pool per entrant",
       "subscribe": "RSS: aibountyradar.com/rss.xml (42 items when checked)."
+    },
+    {
+      "name": "AI Contest board (full listing)",
+      "url": "https://aicontest.info/december-2026/",
+      "covers": "Month pages (december-2026, january-2027 ... april-2027) list every tracked contest with prize and UTC deadline. Pages parse with a simple regex on class 'board-row' and 'data-utc'.",
+      "subscribe": "Fetch the month pages weekly and diff against competitions.json; /kaggle/, /devpost/, /zindi/, /drivendata/ filter by platform."
+    },
+    {
+      "name": "Devpost JSON, page 1 sorted by prize",
+      "url": "https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&order_by=prize-amount&per_page=50",
+      "covers": "Checked Dec 12: 153 open or upcoming; page 1 (top 40 by prize) covers every event with a prize of $225 or more. Keep prizes_counts.cash > 0, then read Who can participate: many small events are students-only or exclude companies.",
+      "subscribe": "Same call weekly; curl returns 403 to plain requests from some hosts, so use a fetch tool with a browser User-Agent."
     }
   ],
   "alertsIntro": "No single directory covers everything and Devpost has shut its RSS, so the practical setup is one of these aggregators for new entries plus the Devpost JSON for the biggest sponsor events."

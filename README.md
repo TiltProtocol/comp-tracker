@@ -91,4 +91,15 @@ Each group has `id`, `title`, `intro`, optional `calloutTitle` and `callout`, an
 
 Editorial selections, not a second copy of the full table. `topPicks` and `governmentPicks` are arrays of `{ name, url, summary }`. `topPicksIntro`, `topPicksNote`, `governmentPicksIntro`, and `governmentPicksNote` are the section copy.
 
+### `data/x-monitoring.json`
+
+Read by the weekly routine, not rendered on the page. `lastUpdated` must match `meta.json`.
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `intro`, `queryNotes`, `howToGrow` | string | How the X sweep runs and how to grow the lists. |
+| `accounts` | object[] | `{ handle, followers, why }`. `handle` starts with `@`; no duplicates. |
+| `queries` | string[] | X search strings for `search_posts_all`. |
+| `ignore` | object[] | `{ handle, reason }` for look-alike, spam or token-reward sources to skip. |
+
 Keep this file free of private notes. It is a public page.

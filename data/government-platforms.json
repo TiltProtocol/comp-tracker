@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-12",
   "groups": [
     {
       "id": "us-federal",
@@ -47,11 +47,11 @@
         {
           "name": "Army xTech",
           "url": "https://xtech.army.mil/competitions/",
-          "lists": "Prize competitions 'powered by xTech' with follow-on contract paths",
-          "typicalPrize": "$25,000 to $50,000 awards inside $1M pools",
-          "whoCanWin": "Varies; the counter-drone event allowed domestic and allied foreign firms",
-          "alerts": "None found",
-          "status": "Live, list loads by script. The one event found (G-TEAD SETAF-AF ACE 27-01) closed Nov 17"
+          "lists": "Open, Active and Closed Army xTech competitions with submission windows; also posted on pit.army.mil/opportunities. Open on Dec 12, 2026: Dismounted Intercept (up to $600,000, closes Dec 28) and Live at CES 2027 (up to $500,000, on-site sign-up Jan 6-8). Active but closed to entries: Disrupt Fires, Search 10, Apex Intercept and two G-TEAD events",
+          "typicalPrize": "$500,000 to $600,000 pools; $10,000 per finalist and up to $150,000 per winner",
+          "whoCanWin": "Small, medium or large businesses with a mature product; read each notice for foreign-ownership limits",
+          "alerts": "No feed; weekly page diff of xtech.army.mil/competitions. @AUTOWAR25 on X posts daily defense opportunity alerts that include xTech",
+          "status": "Live; two open competitions listed on the page (checked Dec 12, 2026). Both are tracked as rows above"
         },
         {
           "name": "DOE American-Made",
@@ -59,8 +59,8 @@
           "lists": "Energy prizes; HeroX mirrors them at herox.com/American-Made-Challenges",
           "typicalPrize": "$2M to $70M",
           "whoCanWin": "Mostly U.S.-based entities; PROSPECT is for U.S. universities",
-          "alerts": "Follow on HeroX; X account @AMCprizes",
-          "status": "Live, list loads by script. Nothing open in software or AI: Tribal Energy Phase 1 closed Dec 4 and PROSPECT Implementation Phase 1 closed Nov 25"
+          "alerts": "Follow on HeroX (herox.com/American-Made-Challenges shows a Closed badge per prize); X account @AMCprizes",
+          "status": "Live, list loads by script. Nothing open in software or AI was confirmed on Dec 12, 2026. Solar Prize Round 5 Hardware and SiC Packaging show no Closed badge on HeroX but are older prizes whose entry windows were not confirmed, so no rows were added"
         },
         {
           "name": "HHS: AHRQ, ACL and CDC",
@@ -151,6 +151,15 @@
           "whoCanWin": "Mirrors the sources above",
           "alerts": "data/active.json, active.csv, feed.xml, deadlines.ics on raw.githubusercontent.com",
           "status": "Live, but the data was built Oct 27, 2026 with no automatic refresh, so re-check generated_at before trusting it"
+        },
+        {
+          "name": "DIU open pathways",
+          "url": "https://www.diu.mil/work-with-us/open-solicitations",
+          "lists": "Commercial Solutions Openings, Challenges and the Bridge program. On Dec 12, 2026: 1 CSO, 0 challenges and 2 Bridge openings (Super Intelligence Gambit closes Dec 15, 11:59 PM ET)",
+          "typicalPrize": "Contracts, not prizes, apart from the challenges pathway (empty now)",
+          "whoCanWin": "U.S. commercial companies; awards are other-transaction agreements",
+          "alerts": "Page diff; the challenges line shows the count of open items; @DIU_x on X",
+          "status": "Live; no cash prize open"
         }
       ]
     },
@@ -200,11 +209,11 @@
         {
           "name": "DrivenData",
           "url": "https://www.drivendata.org/competitions/",
-          "lists": "Government work including the DOE GEMS geothermal prize ($300,000, completed Dec 2026)",
+          "lists": "Data-science prize competitions, including government-sponsored ones (NASA OSDR Data to Discovery, DOE GEMS, NIH SPARK)",
           "typicalPrize": "$10,000 to $300,000",
           "whoCanWin": "Open to the public",
           "alerts": "Blog Atom feed only",
-          "status": "Live. The open competitions seen are not government-run"
+          "status": "Live. NASA OSDR Data to Discovery ($380,000, Phase 1 due Feb 23, 2027) is open and tracked above; DOE GEMS ($300,000) shows Completed (Dec 3, 2026)"
         },
         {
           "name": "Luminary Labs (NASA TechLeap platform)",
@@ -267,7 +276,7 @@
           "typicalPrize": "GBP 100,000 to GBP 1M per stage",
           "whoCanWin": "ALS prize is international; Manchester Prize is UK-led",
           "alerts": "Mailing list on the ALS site",
-          "status": "Live. ALS Stage 1 applications closed Dec 3, 2025; Manchester Round 2 finalists were chosen in Jan 2025. Nothing open to new entrants"
+          "status": "Live. ALS Stage 1 applications closed Dec 3, 2025; Manchester Round 2 finalists were chosen in Jan 2025. Nothing open to new entrants Water Breakthrough Challenge 7 (Ofwat, up to GBP 50M) is open until Jan 5, 2027, 12:00 GMT but is aimed at water-sector collaborations in England and Wales, so it was not added as a row."
         },
         {
           "name": "UK: Innovate UK funding service and UKRI",
@@ -358,6 +367,15 @@
           "whoCanWin": "Not applicable",
           "alerts": "None found",
           "status": "Pages live; UN Global Pulse returned 403. No open cash challenge found"
+        },
+        {
+          "name": "Singapore: Open Innovation Platform (OIP)",
+          "url": "https://www.openinnovation.gov.sg/",
+          "lists": "Public-sector problem statements run with IMDA and agencies",
+          "typicalPrize": "Not read",
+          "whoCanWin": "Not read",
+          "alerts": "Page diff",
+          "status": "Found by search on Dec 12, 2026; the page returned no readable text, so contents are unverified"
         }
       ]
     }

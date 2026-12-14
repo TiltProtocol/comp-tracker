@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "intro": "Accounts and searches for the weekly sweep of X. Add a handle only after checking its follower count and bio against the organizer's site; many look-alike accounts exist.",
   "accounts": [
     {
@@ -91,6 +91,16 @@
       "handle": "@nesta_uk",
       "followers": 101025,
       "why": "Parent of Challenge Works (the Challenge Works account itself has about 15 followers)"
+    },
+    {
+      "handle": "@WeMakeDevs",
+      "followers": 89900,
+      "why": "Runs monthly cash-prize dev and AI-agent hackathons"
+    },
+    {
+      "handle": "@Adellbah",
+      "followers": 31200,
+      "why": "Roundups of live AI and Web3 hackathons with prize amounts and links"
     }
   ],
   "queries": [

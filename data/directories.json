@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "intro": "Ranked for cash plus industry exposure. Rank 1 and 2 hold most of the large pools that accept companies.",
   "directories": [
     {
@@ -131,11 +131,11 @@
     {
       "rank": 15,
       "name": "Army PIT / FUZE opportunities",
-      "url": "https://pit.army.mil/opportunities/",
-      "covers": "Army xTech competitions plus SBIR, TMI and other FUZE calls; each xTech call posts here and on xtech.army.mil",
+      "url": "https://xtech.army.mil/competitions/",
+      "covers": "Army xTech competitions. SBIR, TMI and other FUZE calls used to be indexed at pit.army.mil/opportunities, which returned HTTP 404 on Dec 13, 2026",
       "typicalPrize": "$500k-$600k pools per competition, $10k-$150k per winner",
       "teamFit": "Companies with a field-ready product; many calls only run 2-3 weeks",
-      "alerts": "No feed; weekly page diff of xtech.army.mil/competitions"
+      "alerts": "No feed. The row now points at xtech.army.mil/competitions, the list already used for Army xTech. Weekly page diff of that page."
     },
     {
       "rank": 16,
@@ -154,6 +154,51 @@
       "typicalPrize": "Mixed; $8.4M listed in total",
       "teamFit": "Discovery only; confirm on the organizer page",
       "alerts": "Not checked for a feed"
+    },
+    {
+      "rank": 18,
+      "name": "Immunefi Audit Competitions",
+      "url": "https://immunefi.com/audit-competition/",
+      "covers": "Time-boxed security audit contests with cash and USDC pools",
+      "typicalPrize": "Cash or USDC pools set per contest",
+      "teamFit": "Security researchers and teams; read each contest's rules",
+      "alerts": "Added Dec 13, 2026. No feed noted; check the audit-competition page."
+    },
+    {
+      "rank": 19,
+      "name": "AWS Builder Center Hackathons",
+      "url": "https://builder.aws.com/build/hackathons",
+      "covers": "Corporate hackathons",
+      "typicalPrize": "Cash plus AWS credits; Amplify Your Ideas lists $100,000 cash",
+      "teamFit": "Builders with a builder.aws.com profile; each event has its own country list",
+      "alerts": "Added Dec 13, 2026. Page diff of the hackathons list."
+    },
+    {
+      "rank": 20,
+      "name": "Hack-Nation",
+      "url": "https://hack-nation.ai/",
+      "covers": "Recurring global AI hackathons",
+      "typicalPrize": "Cash plus non-cash credits; Hackathon 8 lists $30,000+ cash",
+      "teamFit": "Accepted applicants, teams of 1-4",
+      "alerts": "Added Dec 13, 2026. Registration is through Luma."
+    },
+    {
+      "rank": 21,
+      "name": "Lumen Loop events",
+      "url": "https://lumenloop.com/events",
+      "covers": "Web3 and Stellar ecosystem events",
+      "typicalPrize": "Mixed; confirm the prize is cash rather than a token",
+      "teamFit": "Web3 builders; skip events paid only in tokens",
+      "alerts": "Added Dec 13, 2026. Stellar Hacks: Full Orbit was not added because the prize is paid in XLM."
+    },
+    {
+      "rank": 22,
+      "name": "AP-HP Data Challenges",
+      "url": "https://www.aphp-data-challenges.org/en/",
+      "covers": "Medical AI data challenges with euro cash prizes",
+      "typicalPrize": "Euro cash; MYOCARDIA lists €25,000",
+      "teamFit": "Individuals and small teams working on medical imaging and health data",
+      "alerts": "Added Dec 13, 2026. Page diff of the challenges site."
     }
   ],
   "alsoChecked": [

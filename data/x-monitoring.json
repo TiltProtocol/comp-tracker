@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "intro": "Accounts and searches for the weekly sweep of X. Add a handle only after checking its follower count and bio against the organizer's site; many look-alike accounts exist.",
   "accounts": [
     {
@@ -101,6 +101,16 @@
       "handle": "@Adellbah",
       "followers": 31200,
       "why": "Roundups of live AI and Web3 hackathons with prize amounts and links"
+    },
+    {
+      "handle": "@0xGiwax",
+      "followers": 6953,
+      "why": "Curates remote Web3 and AI cash hackathons with prize totals and deadlines"
+    },
+    {
+      "handle": "@Cryptosohail",
+      "followers": 5410,
+      "why": "Posts open builder hackathons; check cash versus credits on the official page"
     }
   ],
   "queries": [

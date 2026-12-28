@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "intro": "Ranked for cash plus industry exposure. Rank 1 and 2 hold most of the large pools that accept companies.",
   "directories": [
     {
@@ -276,6 +276,16 @@
       "name": "The Grok Hack",
       "url": "https://grokhack.com/",
       "verdict": "Prize listed as TBA and the window was November. Not added."
+    },
+    {
+      "name": "CrunchDAO Hub",
+      "url": "https://hub.crunchdao.com/",
+      "verdict": "Ongoing quant and biomedical ML competitions, mostly paid in USDC. Watch the hub; cash-prize rows are added only when a contest pays in a listed currency."
+    },
+    {
+      "name": "Codabench",
+      "url": "https://www.codabench.org/",
+      "verdict": "Academic ML benchmark platform hosting challenges such as Algonauts. Confirm cash prizes on each challenge page before adding a row."
     }
   ],
   "aggregators": [

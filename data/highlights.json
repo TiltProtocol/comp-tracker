@@ -1,13 +1,8 @@
 {
-  "lastUpdated": "2026-12-20",
-  "topPicksIntro": "Seven open competitions worth reading first for prize size, who can enter, and how soon they close.",
+  "lastUpdated": "2026-12-27",
+  "topPicksIntro": "Six open competitions worth reading first for prize size, who can enter, and how soon they close.",
   "topPicksNote": "Eligibility depends on where entrants live and work. NSF, NIH and several federal prizes pay only U.S. entities or citizens, and some Devpost events exclude Quebec, Brazil and other regions. Rows marked Restricted or Confirm need a rules read first.",
   "topPicks": [
-    {
-      "name": "Codegeist 2026",
-      "url": "https://codegeist2026.devpost.com/",
-      "summary": "$120,000 cash, closes Dec 22, 2026 (PT). The largest pool open to companies. A Forge app can be listed on the Atlassian Marketplace."
-    },
     {
       "name": "Physical Engineering's Last Exam",
       "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
